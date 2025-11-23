@@ -1,0 +1,73 @@
+#players {
+	position: fixed;
+	z-index: 1;
+	width: 100%;
+	padding: 30px 4vw;
+	background-color: #fff;
+	overflow: scroll;
+	
+	ul {
+		display: flex;
+		flex-wrap: nowrap;
+		width: 105 * 7 + 90px; //横サイズを明示する
+		margin: 0 auto;
+		list-style: none;
+	}
+	
+	li {
+		margin-right: 15px;
+		
+		&:last-child {
+			margin-right: 0;
+		}
+	}
+	
+	button {
+		width: 90px;
+		padding: 10px 0;
+		border: none;
+		background-color: #333;
+		color: #fff;
+		font-size: 16px;
+		border-radius: 40px;
+		box-shadow: 0 0 4px rgba(#000, 0.1);
+		cursor: pointer;
+		
+		em {
+			margin-right: 4px;
+			color: #fff;
+			font-size: 24px;
+			font-weight: bold;
+			font-style: normal;
+			pointer-events: none;
+		}
+	}
+	
+	//----------------------------------------------
+	//モーション
+	
+	button {
+		-webkit-tap-highlight-color: transparent;
+		transition: all 0.2s linear;
+		
+		&.selected {
+			background-color: #de0;
+			color: #000;
+			
+			em {
+				color: #000;
+			}
+		}
+		
+		&.disable {
+			background-color: #ddd;
+			color: #aaa;
+			pointer-events: none;
+			
+			em {
+				color: #aaa;
+			}
+		}
+	}
+	
+}

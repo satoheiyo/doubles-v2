@@ -1,0 +1,19 @@
+@import "html5reset-1.6.1.scss";
+@import "variable";
+
+@import "players";
+@import "matches";
+@import "total";
+
+//共通要素
+* {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	outline: 0;
+}
+
+body {
+	background-color: #eee;
+	font-family: "Helvetica", "Arial", sans-serif;
+}

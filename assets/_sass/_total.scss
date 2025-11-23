@@ -1,0 +1,51 @@
+#total {
+	max-width: 600px;
+	margin: 0 auto;
+	padding: 0 4vw 60px;
+	
+	.play, .serve {
+		margin-top: 15px;
+		padding-top: 20px;
+		border-top: 1px solid #ddd;
+	}
+	
+	h2 {
+		text-align: center;
+		color: #aaa;
+		font-size: 12px;
+		font-weight: bold;
+	}
+	
+	p {
+		margin-top: 10px;
+		color: #aaa;
+		text-align: center;
+		font-size: 12px;
+		line-height: 2em;
+		
+		span{
+			display: inline-block;
+			margin: 0 6px;
+			font-weight: bold;
+		}
+		
+		em {
+			display: inline-block;
+			margin-left: 4px;
+			color: #333;
+			font-size: 17px;
+			font-style: normal;
+			font-weight: normal;
+		}
+	}
+
+	//----------------------------------------------
+	//モーション
+	
+	display: none;
+	//プレイヤー数が選択されてから表示
+	body.selected-players & {
+		display: block;
+	}
+	
+}
